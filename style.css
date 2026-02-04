@@ -1,0 +1,26 @@
+.dicePic {
+    padding-top: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+body {
+    background-color:rgb(19, 19, 21);
+    color:aliceblue;
+    text-align: center;
+}
+
+button {
+    background-color:beige;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+    font-size:medium;
+}
+
+#catPic {
+    max-width: 400px;
+    max-height: 400px;
+}
